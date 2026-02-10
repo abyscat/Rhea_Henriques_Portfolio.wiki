@@ -355,26 +355,26 @@ correction surgery.
 
 > Spoilers ahead!
 
-#### The books have a lot more time travel and explain it better
+<b> The books have a lot more time travel and explain it better </b>
 
 <b>In the books:</b> The historically accurate series is not only for history buffs but also appeals to sci-fi lovers as it focuses on Claire
 travelling through time. The entire concept of time travel is deeply embedded in the story, and the books also show how some of Claire’s friends and enemies are time travellers as well.
 
 <b>On the show:</b> The show’s explanation of time travel is rather unclear, and fans do not get to experience the depths of Gabaldon’s texts.
 
-#### The books bring history to life
+<b> The books bring history to life </b>
 
 <b>In the books:</b> The <i>Outlander</i> books are a great nod to the history of Scotland. The entire premise of the story is sewn into historical facts, which bring the past to life and make the books so much more interesting to read.
 
 <b>On the show:</b> While the show does a great job of portraying life in 18th-century Scotland, it misses out on the nuances that are depicted in the book.
 
-#### The show does not compare to the books when it comes to the intimate scenes
+<b> The show does not compare to the books when it comes to the intimate scenes </b>
 
 <b>In the books:</b> Reading the novels will make you sweaty because, my word, it is hot! Any reader can testify to the number of intimate moments Claire and Jamie share throughout the books. All of which are epic!
 
 <b>On the show:</b> The show has its moments; actually, it has a lot of moments (which we all secretly love), but it’s a whole lot “less” intimate when compared to the books.
 
-#### The books rightly portray how difficult and complex love can be
+<b> The books rightly portray how difficult and complex love can be </b>
 
 <b>In the books:</b> Gabaldon sure knows how to write love, for she depicts it exactly how it is - complex and beyond the understanding of us mere mortals. Each character in print deals with this complexity of emotion.
 
