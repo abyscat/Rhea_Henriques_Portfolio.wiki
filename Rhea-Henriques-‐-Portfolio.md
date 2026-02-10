@@ -1,12 +1,13 @@
 
 # About me
+
 My name is Rhea Henriques. I've had a great fondness for the English language for as long as I can remember. I also love dance, good graphic novels, animals of all varieties, experimental Indian fashion, and, of course, writing. 
 
 # Overview
+
 This repository contains a collection of written works by Rhea Henriques. 
 
-
-# Table of Contents
+# Table of contents
 - [Technical documentation](#Technical-documentation) 
    - [Functional documentation](#Functional-documentation)
    - [Task-oriented documentation](#Task-oriented-documentation)
@@ -17,7 +18,6 @@ This repository contains a collection of written works by Rhea Henriques.
    - [Entertainment](#Entertainment)
 - [Social media](#Social-media)
 - [Marketing mailers](#Marketing-mailers)
-- [PR article](#PR-article)
 
 
 # Technical documentation
@@ -192,6 +192,7 @@ After years of building systems for insurers, I’ve learned one thing: complexi
 [BluePond.AI](http://bluepond.ai/) is here to change that with an end-to-end process run platform for everything insurance. It is the only platform that allows you to take the leap from automation to autonomy. 
 
 <b>Author introduction</b>
+
 With over 20 years of experience in the insurance industry, Kanchana brings deep expertise in consulting, digital transformation, and product development. She has successfully built and scaled multiple AI and machine learning solutions now live at leading U.S. insurers. As the head of product and platform at BluePond.AI, she combines her extensive domain knowledge with cutting-edge AI technologies to drive innovation and transform the way insurance works.
 
 ## Technology
@@ -211,9 +212,11 @@ In this blog, we take a closer look at the key technical challenges we had to ov
 
 
 <b>Challenge 1: Reading messy, non-standard documents</b>
+
 Insurance workflows heavily rely on various documents, including scanned PDFs, Excel sheets, emails, annotated forms, and more. For Sarah, this means spending hours and effort just trying to read and interpret the large volume of data that’s in front of her. 
 
 <b>Our solution: Extraction agents</b>
+
 We deploy modular pipelines trained to read, classify, and extract from any insurance document. These agents combine layout-aware models from third-party document intelligence models, domain-specific logic, and the power of LLMs to convert chaotic inputs into structured, machine-readable data. 
 
 They can extract structured information from complex multi-column page layouts, poor scans, rotated pages, handwritten notes, and more. 
@@ -228,10 +231,12 @@ The result? Automated and reliable reading and accurate extraction across any in
 
 
 <b>Challenge 2: Making LLMs uncover cross-document insights and work at scale</b>
+
 Ben, a claims manager, regularly reviews incident reports filled with vague, unstructured narratives. To make matters more complex, validating a single claim often requires cross-referencing multiple documents, including policies, endorsements, police reports, medical records, and more. While general-purpose LLMs offer some assistance, they lack domain context, come at a high cost, and are prone to generating inaccurate or misleading outputs.
 
 
 <b>Our solution: Targeted LLM use with a hybrid architecture</b>
+
 We use LLMs only in scenarios that demand ambiguity resolution, multi-hop reasoning, or nuanced interpretation. For other routine or well-defined tasks, we rely on deterministic logic and smaller, fine-tuned models tailored to specific functions. This is further strengthened by our proprietary, domain-specific insurance language library. 
 
 
@@ -244,10 +249,12 @@ The result? A reliable, cost-effective language understanding framework that del
 
 
 <b>Challenge 3: Guaranteeing data quality and trust</b>
+
 Even with robust extraction capabilities, edge cases and occasional errors are inevitable. But for users like Sarah and Ben, trust in the data is a must-have. 
 
 
 <b>Our solution: Confidence scoring and human-in-the-loop safeguards</b>
+
 After extraction, each data field undergoes an additional layer of validation. This includes confidence scoring, business rule checks, and comparison against past performance metrics. Each prediction is assigned a confidence score, and low-confidence fields are automatically routed through human-in-the-loop (HITL) workflows for expert review.
 
 BluePond.AI’s team of insurance specialists monitors model outputs while correcting anomalies and continuously updating our proprietary insurance language library. This feedback loop not only improves model accuracy but also enhances its contextual understanding of industry-specific language.
@@ -256,12 +263,15 @@ The result? A system built for transparency and auditability at every step, so u
 
 
 <b>Beyond extraction: Agents that drive action</b>
+
 Extracting data is just the beginning; the real value lies in what happens next. At [BluePond.AI](http://bluepond.ai/), we use intelligent agents to take it a step further and transform raw extracted data into decisions.
 
 <b>Comparison agents</b> 
+
 When Sarah needs to compare a bound policy with a quote, our <b>Comparison Agents</b> do the heavy lifting. They surface only the differences that materially impact risk, automating a task that once required hours of manual review.
 
 <b>Recommendation agents</b> 
+
 During claims evaluation, Ben relies on our <b>Recommendation Agents</b> to synthesize insights across multiple documents and flag critical anomalies. 
 
 These agents answer key questions such as:
@@ -274,6 +284,7 @@ By connecting the dots across unstructured data, our agents deliver clear, conte
 
 
 <b>Classifiers and orchestrators</b>
+
 To coordinate the extraction, comparison, or recommendations agents, [BluePond.AI](http://bluepond.ai/) uses a combination of classifiers and orchestrators.
 
 Lightweight classifiers analyze the document’s layout, structure, and metadata to generate a key signal. Orchestrators, both rule-based and agent-driven, use the key signal to determine which agent to invoke, in what sequence, and how each should operate.
@@ -281,4 +292,90 @@ Lightweight classifiers analyze the document’s layout, structure, and metadata
 This modular routing system ensures that the right agents are activated at the right time, enabling seamless integration of new document types or agent capabilities without disrupting existing workflows.
 
 </b>From document to insight, built on trust</b> 
+
 At [BluePond.AI](http://bluepond.ai/), we’ve built a layered ecosystem of intelligent agents. Each agent is designed to play a specific role in transforming messy insurance documents into clean, trustworthy, decision-grade insights. Our tools are about serving intelligence with trust, precision, and domain expertise built in. Because in insurance, every insight must earn its place, and every decision starts with what you can trust.
+
+## Health and information
+
+### Here's why you should visit an ophthalmologist
+
+Getting one’s eyes examined regularly is essential when it comes to maintaining one’s eye health. However, trying to figure out which eye specialists to visit and when can often be confusing. Should an individual visit an optometrist for deteriorating eyesight, or should they see an ophthalmologist? What kind of services does each eye specialist offer?
+
+<b>Who is an ophthalmologist?</b>
+
+An ophthalmologist is an individual who is a medical doctor capable of performing surgery and surgical procedures on the eye. They complete
+a full medical education program and then begin a residency in ophthalmology, which can be as long as four to seven years. This
+makes their entire learning and training period (almost 12 years) focus on learning the nuances of the eye.
+
+Due to their intensive training, they are very capable of caring for eye health on all levels. An ophthalmologist can perform simple tasks, such
+as routine eye checks, examinations, and filling prescriptions as required. They can also perform complex tasks such as eye surgery and
+post-operative care.
+
+<b>Why should you see an ophthalmologist regularly?</b>
+
+There are many reasons why an individual should see an ophthalmologist over other eye doctors and specialists. These include:
+
+- <b>Level of education</b>
+One of the most important reasons to choose an ophthalmologist is that they can provide complete care. Each ophthalmologist spends at least
+12 to 13 years training to become an ophthalmologist, and a few subspecialists take even longer, as they study a specific part of the eye.
+The amount of study and training that they receive makes them good candidates to be eye health care providers.
+
+- <b>Level of practice</b>
+In certain states, optometrists can also perform minor surgical procedures. However, they do not have the leeway or skill to perform
+complex procedures. This is why an individual should opt for an ophthalmologist. They are trained and licensed to perform complex
+surgeries for eye diseases such as glaucoma and cataracts.
+
+- <b>Will take a complete medical history</b>
+Ophthalmologists spend their first four years of training in medical school. Here, they learn about the human body in general. This gives
+them an added advantage over other eye specialists. With a complete medical profile of the individual, ophthalmologists are capable of
+diagnosing other medical conditions as well as the risk factors that can lead to eye diseases and disorders.
+
+- <b>Oculoplastics</b>
+If an individual is looking to undergo facial cosmetic surgery, they could approach an ophthalmologist who specializes in oculoplastics. Such
+ophthalmologists are skilled in operating on the delicate bones around the eyes as well as eyelids. They will ensure that the individual’s eye
+health is not compromised.
+
+- <b>Ophthalmologist vs. optometrist</b>
+
+An ophthalmologist is a medical practitioner who is highly skilled in providing advanced eye health care and other related services.
+
+On the other hand, an optometrist can provide a basic eye examination and simple services such as refilling a contact prescription and
+performing minor surgical procedures. An optometrist is not a surgical specialist. They undergo only four years of training after graduation and
+do not have the bandwidth to handle major eye conditions.
+
+An individual can visit them to get their eyes examined on an annual basis, get their prescription filled, and diagnose simple eye conditions,
+such as eye infections. In certain states, optometrists are allowed to perform minor surgical procedures such as LASIK surgery and refractive
+correction surgery.
+
+## Entertainment
+
+### 30 Ways Ye Dinnae Ken the Outlander Show Differed from the Books
+
+<i>Outlander</i> began airing in 2014, and since then, it has had us completely hooked. We stan Jamie and Claire’s love that transcends time (literally), and with Droughtlander coming to an end, we’re doing a quick rundown of how much the series has moved away from the books in all these past seasons. 
+
+> Spoilers ahead!
+
+#### The books have a lot more time travel and explain it better
+
+<b>In the books:</b> The historically accurate series is not only for history buffs but also appeals to sci-fi lovers as it focuses on Claire
+travelling through time. The entire concept of time travel is deeply embedded in the story, and the books also show how some of Claire’s friends and enemies are time travellers as well.
+
+<b>On the show:</b> The show’s explanation of time travel is rather unclear, and fans do not get to experience the depths of Gabaldon’s texts.
+
+#### The books bring history to life
+
+<b>In the books:</b> The <i>Outlander</i> books are a great nod to the history of Scotland. The entire premise of the story is sewn into historical facts, which bring the past to life and make the books so much more interesting to read.
+
+<b>On the show:</b> While the show does a great job of portraying life in 18th-century Scotland, it misses out on the nuances that are depicted in the book.
+
+#### The show does not compare to the books when it comes to the intimate scenes
+
+<b>In the books:</b> Reading the novels will make you sweaty because, my word, it is hot! Any reader can testify to the number of intimate moments Claire and Jamie share throughout the books. All of which are epic!
+
+<b>On the show:</b> The show has its moments; actually, it has a lot of moments (which we all secretly love), but it’s a whole lot “less” intimate when compared to the books.
+
+#### The books rightly portray how difficult and complex love can be
+
+<b>In the books:</b> Gabaldon sure knows how to write love, for she depicts it exactly how it is - complex and beyond the understanding of us mere mortals. Each character in print deals with this complexity of emotion.
+
+<b>On the show:</b> The show portrays the characters and their love as linear and easy as pie, which from our own experiences, we know, is not true!
