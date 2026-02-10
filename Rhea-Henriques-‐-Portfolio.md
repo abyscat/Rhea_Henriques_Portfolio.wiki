@@ -19,8 +19,6 @@ This repository contains a collection of written works by Rhea Henriques.
    - [Health and information](#Health-and-information)
    - [Entertainment](#Entertainment)
 - [Social media](#Social-media)
-- [Marketing mailers](#Marketing-mailers)
-
 
 # Technical documentation
 These are some examples of technical documentation that I’ve written during my term as technical writer at Talon.One. 
@@ -381,3 +379,57 @@ travelling through time. The entire concept of time travel is deeply embedded in
 <b>In the books:</b> Gabaldon sure knows how to write love, for she depicts it exactly how it is - complex and beyond the understanding of us mere mortals. Each character in print deals with this complexity of emotion.
 
 <b>On the show:</b> The show portrays the characters and their love as linear and easy as pie, which from our own experiences, we know, is not true!
+
+# Social Media
+
+## Static post 1
+
+<b>Copy</b>: 
+
+~~Multiple emails~~
+
+~~Endless back and forth~~
+
+~~Multiple confusing forms~~
+
+Fast, accurate, autonomous claims processing
+
+Discover Claims CoPilot!
+
+
+<b>Caption copy</b>: 
+
+Tired of chasing emails, approvals, and confusing forms for every claim?
+
+With Claims CoPilot, you can process claims fast, accurately, and autonomously, so your team can focus on what really matters: your clients.
+
+Discover Claims CoPilot today! 
+
+## Static post 2
+
+<b>Copy</b>: 
+
+Your claims team deserves time off. 
+
+Let Claims CoPilot handle the work.
+
+<b>Caption copy</b>: 
+
+Give your claims team a break from the chaos.
+
+With Claims CoPilot, you can reduce manual tasks, get claims processing, and save time. Let Claims CoPilot take on the grunt work, so your team doesn’t have to.
+ 
+## Static post 3 - Feature-specific 
+
+<b>Copy</b>: 
+
+See the source behind the insight in one click 
+
+"We should show the lens feature here"
+
+<b>Caption</b>: 
+
+AI insights should never be a black box. [BluePond.AI's](http://bluepond.ai/) LENS feature allows you to see exactly where each recommendation comes from, empowering smarter, faster, and more trustworthy decisions.
+
+See more of my social media work [here](https://www.linkedin.com/company/bluepondai/posts/). 
+
