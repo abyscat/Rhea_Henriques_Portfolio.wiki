@@ -97,7 +97,7 @@ You can find the created program on the <b>Loyalty</b> page, and you can import 
 > [!TIP]
 > To reward customers with loyalty points linked to their customer profiles, see creating profile-based loyalty programs.
 
-### Related pages
+<b> Related pages </b>
 - <Page 1>
 - <Page 2>
 
