@@ -3,7 +3,7 @@
 
 My name is Rhea Henriques. I've had a great fondness for the English language for as long as I can remember. I also love dance, good graphic novels, animals of all varieties, experimental Indian fashion, and, of course, writing. 
 
-If you want to chat, you can [email me at](mailto:rhen317@gmail.com). <--- Click here to send me an email.    
+If you want to chat or just really love cats, feel free to [email me](mailto:rhen317@gmail.com). <--- Click here to send me an email.    
 
 # Overview
 
